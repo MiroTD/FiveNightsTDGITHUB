@@ -453,18 +453,18 @@
     ]
   },
   "Dark Frostbear": {
-    "Type": "Cone + Slow",
+    "Type": "AOE",
     "Image": "rbxassetid://79281029634533",
-    "Rarity": "Secret",
-    "PlacePrice": 1500,
-    "Max": 2,
+    "Rarity": "Nightmare",
+    "PlacePrice": 100,
+    "Max": 8,
     "Event": "Christmas",
     "hitboxOffset": {"X": 0, "Y": 0, "Z": 0},
     "Upgrades": [
-      {"Price": 0, "Range": 20, "Damage": 63, "Cooldown": 1.2, "Slow": 0.85, "SlowTime": 1},
-      {"Price": 2500, "Range": 22, "Damage": 73, "Cooldown": 1.1, "Slow": 0.85, "SlowTime": 1},
-      {"Price": 4000, "Range": 24, "Damage": 84, "Cooldown": 1, "Slow": 0.85, "SlowTime": 1},
-      {"Price": 6000, "Range": 25, "Damage": 95, "Cooldown": 1, "Slow": 0.85, "SlowTime": 1}
+      {"Price": 0, "Range": 20, "Damage": 630, "Cooldown": 0.05, "Slow": 0.85, "SlowTime": 1},
+      {"Price": 2500, "Range": 22, "Damage": 730, "Cooldown": 0.05, "Slow": 0.85, "SlowTime": 1},
+      {"Price": 4000, "Range": 24, "Damage": 840, "Cooldown": 0.05, "Slow": 0.85, "SlowTime": 1},
+      {"Price": 6000, "Range": 25, "Damage": 950, "Cooldown": 0.01, "Slow": 0.85, "SlowTime": 1}
     ]
   },
   "Freddy Frostbear": {
